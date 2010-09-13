@@ -39,3 +39,5 @@
 |RPC|"http://github.com/oleganza/emrpc":http://github.com/oleganza/emrpc|
 |IRC|"http://github.com/Sutto/marvin":http://github.com/Sutto/marvin|
 |Spec|"http://github.com/tmm1/em-spec":http://github.com/tmm1/em-spec|
+|Cassandra|"http://github.com/fauna/cassandra":http://github.com/fauna/cassandra|
+|Thrift|"http://github.com/fauna/thrift_client":http://github.com/fauna/thrift_client|
