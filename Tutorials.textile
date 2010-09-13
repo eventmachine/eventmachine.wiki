@@ -1,0 +1,11 @@
+* "Testing Evented and AMQP apps with EMSpec":http://kallistec.com/2009/04/25/testing-evented-and-amqp-apps-with-em-spec/
+* "EM HTTP Request Screencast":http://everburning.com/news/eventmachine-screencast-em-http-request/
+* "EventMachine Introduction":http://everburning.com/news/eventmachine-introductions/
+* "Playing with EventMachine":http://everburning.com/news/playing-with-eventmachine/
+* "An EventMachine Tutorial":http://20bits.com/articles/an-eventmachine-tutorial/
+* "Ruby EventMachine - The Speed Demon":http://www.igvita.com/2008/05/27/ruby-eventmachine-the-speed-demon/
+* "Distributed programming with Jabber and EventMachine":http://nutrun.com/weblog/distributed-programming-with-jabber-and-eventmachine/
+* "EventMachine: Fast and Scalable Event-Driven I/O Framework":http://www.infoq.com/news/2008/06/eventmachine
+* "Scalable Ruby Processing with EventMachine":http://www.mikeperham.com/2010/01/27/scalable-ruby-processing-with-eventmachine/
+* "Ruby EventMachine: a short introduction":http://www.neeraj.name/blog/articles/890-ruby-eventmachine-a-short-introduction
+* "EventMachine MapReduce":http://nutrun.com/weblog/eventmachine-mapreduce/
