@@ -58,7 +58,7 @@ end</code></pre>
 
 h3. Instance
 
-<pre><code>EventMachine::Timer.new(1, proc { puts 'hi' })</pre></code>
+<code>EventMachine::Timer.new(1, proc { puts 'hi' })</code>
 
 * Instances can use blocks too of course...
 * Scheduled as soon as the reactor is unblocked, and in strict order of definition.
