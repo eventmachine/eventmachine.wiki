@@ -1,0 +1,5 @@
+<pre><code>  git clone git://github.com/eventmachine/eventmachine.git
+  cd eventmachine
+  rake build
+
+  irb -Ilib:ext</code></pre>
