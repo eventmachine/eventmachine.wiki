@@ -10,6 +10,7 @@
 |HTTPClient2|[Built-in]|
 |AMQP|"http://github.com/tmm1/amqp":http://github.com/tmm1/amqp|
 |MySQL|"http://github.com/tmm1/em-mysql":http://github.com/tmm1/em-mysql|
+|MySQLPlus|"http://github.com/igrigorik/em-mysqlplus":http://github.com/igrigorik/em-mysqlplus|
 |SMTP|[Built-in]|
 ||"http://github.com/yakischloba/em-mailer":http://github.com/yakischloba/em-mailer|
 |Postgres|[Built-in]|
