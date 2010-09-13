@@ -10,7 +10,7 @@ h2. Client Example
       p data
     end
   end
-   EventMachine::run {
+  EventMachine::run {
     EventMachine::connect '127.0.0.1', 8081, Echo
   }</code></pre>
 
