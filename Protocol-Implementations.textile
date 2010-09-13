@@ -40,7 +40,7 @@
 |Proxy|"http://github.com/igrigorik/em-proxy":http://github.com/igrigorik/em-proxy|
 ||"http://github.com/mojombo/proxymachine":http://github.com/mojombo/proxymachine|
 |WebSocket|"http://github.com/igrigorik/em-websocket":http://github.com/igrigorik/em-websocket|
-|SMMP|"http://github.com/augustzf/ruby-smpp":http://github.com/augustzf/ruby-smpp|
+|SMPP|"http://github.com/augustzf/ruby-smpp":http://github.com/augustzf/ruby-smpp|
 |RPC|"http://github.com/oleganza/emrpc":http://github.com/oleganza/emrpc|
 |IRC|"http://github.com/Sutto/marvin":http://github.com/Sutto/marvin|
 |Spec|"http://github.com/tmm1/em-spec":http://github.com/tmm1/em-spec|
