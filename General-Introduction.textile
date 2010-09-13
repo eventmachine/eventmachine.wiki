@@ -1,12 +1,12 @@
 h2. The Reactor
 
-The reactor must be in control of the main ruby thread. Generally you wrap your entire program inside of the run block:
+The reactor is the core of EventMachine. All of EMs processing happens in the reactor. Your application will create code that hooks into the reactor, using timers, socket connections or various other means. Typically you'll wrap your entire application inside an <code>EM#run</code>block.
 
 <pre><code>EventMachine::run do
   EventMachine::start_server ...
 end</code></pre>
 
-The end of the blocks execution will spin up the reactor, this will not return until something in the runtime loop calls  EventMachine::stop. . The rest of the code in below assumes being run inside a run block.
+This block won't complete until <code>EM#stop</code> is called. The reactor will loop infinitely. All of the examples on this page assume they are being executed inside the reactor.
 
 h2. Connections
 
