@@ -14,6 +14,9 @@ You can start out by installing the gem with a simple <code>gem install eventmac
 
 Once you've got EM available, we've got a quick [[General Introduction]] to give you the basics then take a look at the [[Code Snippets]] to get yourself started. There is also a [[FAQ]] available.
 
+When you're in the mood for more in-depth documentation check out the "rdoc":http://eventmachine.rubyforge.org/
+
+
 h2. Getting Help
 
 | Mailing List | http://groups.google.com/group/eventmachine |
