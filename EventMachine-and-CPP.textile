@@ -88,6 +88,8 @@ The steps are as follows
 
 This will give you a static library that you can link against.
 
+There is an "example rake file":http://github.com/eventmachine/eventmachine/blob/master/tasks/cpp.rake_example available to build CPP programs with.
+
 One important thing to remember is that if your EventMachine files were compiled with any libraries (-lcrypto -lssl etc.) then your target application will need to pass those flags to the linker as well.
 
 A sample project might look like the following
