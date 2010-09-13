@@ -12,7 +12,7 @@ h2. Getting Started
 
 You can start out by installing the gem with a simple <code>gem install eventmachine</code>. If you're a bit more daring and want to live on the bleeding edge, you can [[grab and build|Building EventMachine]] EM yourself.
 
-Once you've got EM available, we've got a quick [[General Introduction]] to give you the basics then take a look at the [[Code Snippets]] to get yourself started. There is also a [[FAQ]] available.
+Once you've got EM available, we've got a quick [[General Introduction]] to give you the basics then take a look at the [[Code Snippets]] to get yourself started. We've gathered together some [[Tutorials]] to help you find your footing and there is a [[FAQ]] available for some common questions.
 
 When you're in the mood for more in-depth documentation check out the "rdoc":http://eventmachine.rubyforge.org/
 
