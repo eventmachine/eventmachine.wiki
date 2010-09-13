@@ -10,7 +10,7 @@
 |HTTPClient2|[Built-in]|
 |AMQP|"http://github.com/tmm1/amqp":http://github.com/tmm1/amqp|
 |MySQL|"http://github.com/tmm1/em-mysql":http://github.com/tmm1/em-mysql|
-|MySQLPlus|"http://github.com/igrigorik/em-mysqlplus":http://github.com/igrigorik/em-mysqlplus|
+||"http://github.com/igrigorik/em-mysqlplus":http://github.com/igrigorik/em-mysqlplus|
 |SMTP|[Built-in]|
 ||"http://github.com/yakischloba/em-mailer":http://github.com/yakischloba/em-mailer|
 |Postgres|[Built-in]|
@@ -30,6 +30,7 @@
 |XML Push Parser|"http://github.com/eventmachine/evma_xmlpushparser":http://github.com/eventmachine/evma_xmlpushparser|
 |Redis|"http://github.com/madsimian/em-redis":http://github.com/madsimian/em-redis|
 |MongoDB|"http://github.com/tmm1/rmongo":http://github.com/tmm1/rmongo|
+||"http://github.com/bcg/em-mongo":http://github.com/bcg/em-mongo|
 |CouchDB|"http://github.com/saivenkat/em-couchdb":http://github.com/saivenkat/em-couchdb|
 |Beanstalk|"http://github.com/dj2/em-jack":http://github.com/dj2/em-jack|
 |SNMP|"http://github.com/normelton/snmp4em":http://github.com/normelton/snmp4em|
