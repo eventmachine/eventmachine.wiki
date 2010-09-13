@@ -3,3 +3,10 @@
   rake build
 
   irb -Ilib:ext</code></pre>
+
+EventMachine may require the following dependencies, depending on your specific usage:
+
+* OpenSSL
+* libstd++ (some systems, such as debian, may require an explicit install in order for the compiler to support this)
+* Ruby
+* Rake
