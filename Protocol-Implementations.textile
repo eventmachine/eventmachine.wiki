@@ -43,3 +43,4 @@
 |Cassandra|"http://github.com/fauna/cassandra":http://github.com/fauna/cassandra|
 |Thrift|"http://github.com/fauna/thrift_client":http://github.com/fauna/thrift_client|
 |Solr|"http://github.com/mwmitchell/rsolr-async":http://github.com/mwmitchell/rsolr-async|
+|Syslog|"http://github.com/melito/em-syslog":http://github.com/melito/em-syslog|
