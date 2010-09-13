@@ -169,7 +169,7 @@ or
 
 h2. EM over a Serial Port
 
-It is actually possible to use Guilliame Perionnet's ruby-serialport library with (the pure Ruby) EventMachine. The following code works with EventMachine 0.12.2 and ruby-serialport 0.7.0:
+It is actually possible to use Guilliame Perionnet's "ruby-serialport":http://rubyforge.org/projects/ruby-serialport/ library with (the pure Ruby) EventMachine. The following code works with EventMachine 0.12.2 and ruby-serialport 0.7.0:
 
 <pre><code>  $eventmachine_library = :pure_ruby # need to force pure ruby
   require 'eventmachine'
