@@ -10,7 +10,7 @@ This block won't complete until <code>EM#stop</code> is called. The reactor will
 
 h2. Connections
 
-There are a few different ways to define connections, blocks/procs, modules or classes. A lot of people settle for modules, this leaves flexibility in the future.
+There are a few different ways to define connections: blocks/procs, modules or classes. A lot of people settle for modules, this leaves flexibility in the future.
 
 h3. Blocks/Procs
 
