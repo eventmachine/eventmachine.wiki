@@ -42,6 +42,7 @@
 |WebSocket|"http://github.com/igrigorik/em-websocket":http://github.com/igrigorik/em-websocket|
 |SMPP|"http://github.com/augustzf/ruby-smpp":http://github.com/augustzf/ruby-smpp|
 |RPC|"http://github.com/oleganza/emrpc":http://github.com/oleganza/emrpc|
+||"https://github.com/dougbradbury/rubarb":https://github.com/dougbradbury/rubarb|
 |IRC|"http://github.com/Sutto/marvin":http://github.com/Sutto/marvin|
 |Spec|"http://github.com/tmm1/em-spec":http://github.com/tmm1/em-spec|
 |Cassandra|"http://github.com/fauna/cassandra":http://github.com/fauna/cassandra|
