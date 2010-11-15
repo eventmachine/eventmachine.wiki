@@ -50,3 +50,4 @@
 |Solr|"http://github.com/mwmitchell/rsolr-async":http://github.com/mwmitchell/rsolr-async|
 |Syslog|"http://github.com/melito/em-syslog":http://github.com/melito/em-syslog|
 |Amazon S3|"http://github.com/peritor/happening":http://github.com/peritor/happening|
+|OSCAR (AIM, ICQ)|"https://github.com/pavelrosputko/em-oscar":https://github.com/pavelrosputko/em-oscar|
