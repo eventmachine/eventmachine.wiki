@@ -2,6 +2,8 @@ h2. Client Example
 
 <pre><code>
 #!/usr/bin/env ruby
+#
+# client_1
 
 require 'rubygems'
 require 'eventmachine'
@@ -24,6 +26,13 @@ EventMachine.run {
 A more complicated example:
 
 <pre><code>
+#!/usr/bin/env ruby
+#
+# client_2
+
+require 'rubygems'
+require 'eventmachine'
+
 class Echo < EventMachine::Connection
     def initialize(*args)
       super
@@ -41,12 +50,19 @@ class Echo < EventMachine::Connection
     end
   end
 
-  EventMachine::connect '127.0.0.1', 22, Echo
+  EventMachine::connect '127.0.0.1', 8081, Echo
 </code></pre>
 
 h2. Server Example
 
-<pre><code>  require 'eventmachine'
+<pre><code>
+#!/usr/bin/env ruby
+#
+# server_1
+
+require 'rubygems'
+require 'eventmachine'
+require 'eventmachine'
 
   module EchoServer
     def post_init
