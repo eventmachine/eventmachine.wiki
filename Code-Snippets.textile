@@ -81,8 +81,7 @@ require 'eventmachine'
 
 h2. Trying Things Out
 
-To try things out, you'll need two windows.
-In window 1, start up the server:
+To try things out, you'll need two windows. In window 1, start up the server:
 
 <pre><code>
 % server_1
@@ -105,8 +104,7 @@ hiho
 ^]
 </code></pre>
 
-You can also try out the client and server together.
-In window 2, start up the client:
+You can also try out the client and server together. In window 2, start up the client:
 
 <pre><code>
 % client_1
