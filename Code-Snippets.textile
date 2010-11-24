@@ -10,7 +10,7 @@ require 'eventmachine'
 
 class Echo < EventMachine::Connection
   def post_init
-    send_data "Hello"
+    send_data 'Hello'
   end
 
   def receive_data(data)
