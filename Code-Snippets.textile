@@ -136,14 +136,14 @@ require 'eventmachine'
 
 h2. Trying Things Out
 
-To try things out, you'll need two windows. In window 1, start up the server:
+To try things out, you'll need two windows. In window 1, start up server_1:
 
 <pre><code>
 % server_1
 running echo server on 8081
 </code></pre>
 
-Then, in window 2, telnet to the server and type something...
+Then, in window 2, telnet to server_1 and type something...
 
 <pre><code>
 % telnet localhost 8081
@@ -159,7 +159,7 @@ hiho
 ^]
 </code></pre>
 
-You can also try out the client and server together. In window 2, start up the client:
+You can also try out the client and server together. In window 2, start up client_1:
 
 <pre><code>
 % client_1
