@@ -125,7 +125,7 @@ require 'eventmachine'
     end
 
     def receive_data data
-      send_data ">>>you sent: #{data}"
+      send_data ">>> you sent: #{data}"
     end
   end
 
