@@ -16,7 +16,8 @@ h2. Client Example
 
 A more complicated example:
 
-<pre><code>  class Echo < EventMachine::Connection
+<pre><code>
+class Echo < EventMachine::Connection
     def initialize(*args)
       super
       # stuff here...
@@ -33,7 +34,8 @@ A more complicated example:
     end
   end
 
-  EventMachine::connect '127.0.0.1', 22, Echo</code></pre>
+  EventMachine::connect '127.0.0.1', 22, Echo
+</code></pre>
 
 h2. Server Example
 
@@ -55,6 +57,22 @@ h2. Server Example
   }</code></pre>
 
 h2. Telnet Example
+
+<pre><code>
+% telnet localhost 8081
+Trying ::1...
+telnet: connect to address ::1: Connection refused
+Trying fe80::1...
+telnet: connect to address fe80::1: Connection refused
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+hiho
+>>> you sent: hiho
+^]
+</code></pre>
+
+h2. Keyboard Input Example
 
 EventMachine can respond to keyboard events. This gives your event-driven programs the ability to respond to input from local users.
 
