@@ -79,7 +79,17 @@ require 'eventmachine'
     puts 'running echo server on 8081'
   }</code></pre>
 
-h2. Telnet Example
+h2. Trying Things Out
+
+To try things out, you'll need two windows.
+In window 1, start up the server:
+
+<pre><code>
+% server_1
+running echo server on 8081
+</code></pre>
+
+Then, in window 2, telnet to the server and type something...
 
 <pre><code>
 % telnet localhost 8081
@@ -93,6 +103,15 @@ Escape character is '^]'.
 hiho
 >>> you sent: hiho
 ^]
+</code></pre>
+
+You can also try out the client and server together.
+In window 2, start up the client:
+
+<pre><code>
+% client_1
+">>> you sent: Hello"
+^C...
 </code></pre>
 
 h2. Keyboard Input Example
