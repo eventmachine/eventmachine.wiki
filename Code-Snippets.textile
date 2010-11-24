@@ -1,18 +1,25 @@
 h2. Client Example
 
-<pre><code>  class Echo < EventMachine::Connection
-    def initialize(*args)
-      super
-      # stuff here...
-    end
-    
-    def receive_data(data)
-      p data
-    end
+<pre><code>
+#!/usr/bin/env ruby
+
+require 'rubygems'
+require 'eventmachine'
+
+class Echo < EventMachine::Connection
+  def post_init
+    send_data "Hello"
   end
-  EventMachine::run {
-    EventMachine::connect '127.0.0.1', 8081, Echo
-  }</code></pre>
+
+  def receive_data(data)
+    p data
+  end
+end
+
+EventMachine.run {
+  EventMachine.connect '127.0.0.1', 8081, Echo
+}
+</code></pre>
 
 A more complicated example:
 
