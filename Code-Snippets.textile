@@ -53,6 +53,61 @@ class Echo < EventMachine::Connection
   EventMachine::connect '127.0.0.1', 8081, Echo
 </code></pre>
 
+An even more complicated example, with keyboard input and queuing:
+
+<pre><code>
+#!/usr/bin/env ruby
+#
+# client_3
+
+require 'rubygems'
+require 'eventmachine'
+
+class Echo < EM::Connection
+  attr_reader :queue
+
+  def initialize(q)
+    @queue = q
+
+    cb = Proc.new do |msg|
+      send_data(msg)
+      q.pop &cb
+    end
+
+    q.pop &cb
+  end
+
+  def post_init
+    send_data('Hello')
+  end
+
+  def receive_data(data)
+    p data
+  end
+end
+
+class KeyboardHandler < EM::Connection
+  include EM::Protocols::LineText2
+
+  attr_reader :queue
+
+  def initialize(q)
+    @queue = q
+  end
+
+  def receive_line(data)
+    @queue.push(data)
+  end
+end
+
+EM.run {
+  q = EM::Queue.new
+
+  EM.connect('127.0.0.1', 8081, Echo, q)
+  EM.open_keyboard(KeyboardHandler, q)
+}
+</pre></code>
+
 h2. Server Example
 
 <pre><code>
@@ -112,6 +167,15 @@ You can also try out the client and server together. In window 2, start up the c
 ^C...
 </code></pre>
 
+Or, try client_3:
+
+<pre><code>
+% client_3
+">>> you sent: Hello"
+foo!
+">>> you sent: foo!"
+^C...
+</code></pre>
 h2. Keyboard Input Example
 
 EventMachine can respond to keyboard events. This gives your event-driven programs the ability to respond to input from local users.
