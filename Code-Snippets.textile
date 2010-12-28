@@ -34,23 +34,23 @@ require 'rubygems'
 require 'eventmachine'
 
 class Echo < EventMachine::Connection
-    def initialize(*args)
-      super
-      # stuff here...
-    end
-     
-    def receive_data(data)
-      p data
-      send_data data
-      close_connection_after_writing 
-    end
-
-    def unbind
-      p ' connection totally closed'
-    end
+  def initialize(*args)
+    super
+    # stuff here...
+  end
+   
+  def receive_data(data)
+    p data
+    send_data data
+    close_connection_after_writing 
   end
 
-  EventMachine::connect '127.0.0.1', 8081, Echo
+  def unbind
+    p ' connection totally closed'
+  end
+end
+
+EventMachine::connect '127.0.0.1', 8081, Echo
 </code></pre>
 
 An even more complicated example, with keyboard input and queuing:
