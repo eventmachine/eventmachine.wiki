@@ -11,6 +11,7 @@
 |AMQP|"http://github.com/tmm1/amqp":http://github.com/tmm1/amqp|
 |MySQL|"http://github.com/tmm1/em-mysql":http://github.com/tmm1/em-mysql|
 ||"http://github.com/igrigorik/em-mysqlplus":http://github.com/igrigorik/em-mysqlplus|
+||"https://github.com/brianmario/mysql2/blob/master/lib/mysql2/em.rb":https://github.com/brianmario/mysql2/blob/master/lib/mysql2/em.rb
 |SMTP|[Built-in]|
 ||"http://github.com/yakischloba/em-mailer":http://github.com/yakischloba/em-mailer|
 |Postgres|[Built-in]|
