@@ -9,7 +9,7 @@ This unique combination makes EventMachine a premier choice for designers of cri
 
 h2. Getting Started
 
-You can start out by installing the gem with a simple <code>gem install eventmachine</code>. If you're a bit more daring and want to live on the bleeding edge, you can [[grab and build|Building EventMachine]] EM yourself.
+You can start out by installing the gem with a simple <code>gem install eventmachine</code> (or <code>gem install eventmachine --pre</code> for the latest dev version). If you're a bit more daring and want to live on the bleeding edge, you can [[grab and build|Building EventMachine]] EM yourself.
 
 Once you've got EM available, we've got a quick [[General Introduction]] to give you the basics then take a look at the [[Code Snippets]] to get yourself started. We've gathered together some [[Tutorials]] to help you find your footing and there is a [[FAQ]] available for some common questions.
 
