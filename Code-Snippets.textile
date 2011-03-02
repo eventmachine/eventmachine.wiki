@@ -50,7 +50,9 @@ class Echo < EventMachine::Connection
   end
 end
 
-EventMachine::connect '127.0.0.1', 8081, Echo
+EventMachine.run {
+  EventMachine.connect '127.0.0.1', 8081, Echo
+}
 </code></pre>
 
 An even more complicated example, with keyboard input and queuing:
