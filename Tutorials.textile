@@ -4,7 +4,7 @@
 * "Playing with EventMachine":http://everburning.com/news/playing-with-eventmachine/
 * "An EventMachine Tutorial":http://20bits.com/articles/an-eventmachine-tutorial/
 * "Ruby EventMachine - The Speed Demon":http://www.igvita.com/2008/05/27/ruby-eventmachine-the-speed-demon/
-* "Distributed programming with Jabber and EventMachine":http://nutrun.com/weblog/distributed-programming-with-jabber-and-eventmachine/
+* "Distributed programming with Jabber and EventMachine":http://nutrun.com/weblog/2008/05/04/distributed-programming-with-jabber-and-eventmachine.html
 * "EventMachine: Fast and Scalable Event-Driven I/O Framework":http://www.infoq.com/news/2008/06/eventmachine
 * "Scalable Ruby Processing with EventMachine":http://www.mikeperham.com/2010/01/27/scalable-ruby-processing-with-eventmachine/
 * "Ruby EventMachine: a short introduction":http://www.neeraj.name/2009/12/15/ruby-eventmachine-a-short-introduction.html
