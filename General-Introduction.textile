@@ -1,6 +1,6 @@
 h2. The Reactor
 
-The reactor is the core of EventMachine. All of EMs processing happens in the reactor. Your application will create code that hooks into the reactor, using timers, socket connections or various other means. Typically you'll wrap your entire application inside an <code>EM#run</code>block.
+The reactor is the core of EventMachine. All of EM's processing happens in the reactor. Your application will create code that hooks into the reactor, using timers, socket connections or various other means. Typically you'll wrap your entire application inside an <code>EM#run</code>block.
 
 <pre><code>EventMachine::run do
   EventMachine::start_server ...
