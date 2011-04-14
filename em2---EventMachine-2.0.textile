@@ -40,7 +40,7 @@ h3. Why don't you use "libevent":http://monkey.org/~provos/libevent/ or "libev?"
 ** We could think so now, and find problems later
 ** In which case we would be glued to a library we don't have control over
 * They are pretty old. Maybe we'll put new spin on things.
-* If you want libev, you can use "Rev":http://github.com/tarcieri/rev/tree/master
+* If you want libev, you can use "cool.io":http://coolio.github.com/.
 
 h2. Code
 
