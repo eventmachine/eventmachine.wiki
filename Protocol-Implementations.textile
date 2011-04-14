@@ -26,6 +26,7 @@
 |DNS|"http://github.com/astro/em-dns":http://github.com/astro/em-dns|
 ||"http://github.com/astro/em-asyncns":http://github.com/astro/em-asyncns|
 ||"http://github.com/mperham/em-resolv-replace":http://github.com/mperham/em-resolv-replace|
+||"http://github.com/ibc/em-udns":http://github.com/ibc/em-udns|
 |PowerDNS|"http://github.com/martinemde/em-powerdns":http://github.com/martinemde/em-powerdns|
 |ICMP|"http://github.com/yakischloba/icmp4em":http://github.com/yakischloba/icmp4em|
 |XML Push Parser|"http://github.com/eventmachine/evma_xmlpushparser":http://github.com/eventmachine/evma_xmlpushparser|
