@@ -7,6 +7,5 @@
 * "Distributed programming with Jabber and EventMachine":http://nutrun.com/weblog/2008/05/04/distributed-programming-with-jabber-and-eventmachine.html
 * "EventMachine: Fast and Scalable Event-Driven I/O Framework":http://www.infoq.com/news/2008/06/eventmachine
 * "Scalable Ruby Processing with EventMachine":http://www.mikeperham.com/2010/01/27/scalable-ruby-processing-with-eventmachine/
-* "Ruby EventMachine: a short introduction":http://www.neeraj.name/2009/12/15/ruby-eventmachine-a-short-introduction.html
 * "EventMachine MapReduce":http://nutrun.com/weblog/2008/09/09/eventmachine-mapreduce.html
 * "Introduction, and how to avoid callback spaghetti":http://rubylearning.com/blog/2010/10/01/an-introduction-to-eventmachine-and-how-to-avoid-callback-spaghetti/
