@@ -1,6 +1,6 @@
 h2. Client Example
 
-<pre><code>
+```ruby
 #!/usr/bin/env ruby
 #
 # client_1
@@ -21,11 +21,11 @@ end
 EventMachine.run {
   EventMachine.connect '127.0.0.1', 8081, Echo
 }
-</code></pre>
+```
 
 A more complicated example:
 
-<pre><code>
+```ruby
 #!/usr/bin/env ruby
 #
 # client_2
@@ -53,11 +53,11 @@ end
 EventMachine.run {
   EventMachine.connect '127.0.0.1', 8081, Echo
 }
-</code></pre>
+```
 
 An even more complicated example, with keyboard input and queuing:
 
-<pre><code>
+```ruby
 #!/usr/bin/env ruby
 #
 # client_3
@@ -108,11 +108,11 @@ EM.run {
   EM.connect('127.0.0.1', 8081, Echo, q)
   EM.open_keyboard(KeyboardHandler, q)
 }
-</pre></code>
+```
 
 h2. Server Example
 
-<pre><code>
+```ruby
 #!/usr/bin/env ruby
 #
 # server_1
@@ -133,7 +133,8 @@ require 'eventmachine'
   EventMachine::run {
     EventMachine::start_server "127.0.0.1", 8081, EchoServer
     puts 'running echo server on 8081'
-  }</code></pre>
+  }
+```
 
 h2. Trying Things Out
 
@@ -177,13 +178,15 @@ foo!
 ">>> you sent: foo!"
 ^C...
 </code></pre>
+
 h2. Keyboard Input Example
 
 EventMachine can respond to keyboard events. This gives your event-driven programs the ability to respond to input from local users.
 
 Programming EM to handle keyboard input in Ruby is simplicity itself. Just use EventMachine#open_keyboard, and supply the name of a Ruby module or class that will receive the input:
 
-<pre><code>  require 'rubygems'
+```ruby
+  require 'rubygems'
   require 'eventmachine'
  
   module MyKeyboardHandler
@@ -194,11 +197,13 @@ Programming EM to handle keyboard input in Ruby is simplicity itself. Just use E
  
   EM.run {
      EM.open_keyboard(MyKeyboardHandler)
-  }</code></pre>
+  }
+```
 
 If you want EM to send line-buffered keyboard input to your program, just include the LineText?2 protocol module in your handler class or module:
 
-<pre><code>  require 'rubygems'
+```ruby
+  require 'rubygems'
   require 'eventmachine'
 
   module MyKeyboardHandler
@@ -210,7 +215,8 @@ If you want EM to send line-buffered keyboard input to your program, just includ
  
   EM.run {
     EM.open_keyboard(MyKeyboardHandler)
-  }</code></pre>
+  }
+```
 
 As we said, simplicity itself. You can call EventMachine#open_keyboard at any time while the EM reactor loop is running. In other words, the method invocation may appear anywhere in an EventMachine#run block, or in any code invoked in the #run block.
 
@@ -222,7 +228,8 @@ h2. Writing out to clients before Exit
 
 Let connections finish their work before stopping EM for good.
 
-<pre><code>  class Server
+```ruby
+  class Server
   attr_accessor :connections
   
   def initialize
@@ -267,34 +274,42 @@ EventMachine::run {
   s = Server.new
   s.start
   puts "New server listening"
-}</code></pre>
+}
+```
 
 h2. Ports
 
 h3. Start a server on an unassigned port
 
-<pre><code>  require ‘socket’
+```ruby
+  require 'socket'
 
   EM.run {
-    srvr = EM.start_server “0.0.0.0”, 0
+    srvr = EM.start_server "0.0.0.0", 0
     p Socket.unpack_sockaddr_in( EM.get_sockname( srvr ))
-  }</code></pre>
+  }
+```
 
 h3. Determine clients port
 
-<pre><code>  port, *ip_parts = get_peername[2,6].unpack "nC4"
-  ip = ip_parts.join('.')</code></pre>
+```ruby
+  port, *ip_parts = get_peername[2,6].unpack "nC4"
+  ip = ip_parts.join('.')
+```
 
 or
 
-<pre><code>  require 'socket'
-  port, ip = Socket.unpack_sockaddr_in(get_peername)</code></pre>
+```ruby
+  require 'socket'
+  port, ip = Socket.unpack_sockaddr_in(get_peername)
+```
 
 h2. EM over a Serial Port
 
 It is actually possible to use Guilliame Perionnet's "ruby-serialport":http://rubyforge.org/projects/ruby-serialport/ library with (the pure Ruby) EventMachine. The following code works with EventMachine 0.12.2 and ruby-serialport 0.7.0:
 
-<pre><code>  $eventmachine_library = :pure_ruby # need to force pure ruby
+```ruby
+  $eventmachine_library = :pure_ruby # need to force pure ruby
   require 'eventmachine'
   gem_original_require 'serialport'
   require 'smsrelay/gsmpdu'
@@ -362,13 +377,15 @@ It is actually possible to use Guilliame Perionnet's "ruby-serialport":http://ru
         return(nil)
       end
     end
-  end</code></pre>
+  end
+```
 
 h2. Using EventMachine with GTK+
 
 GTK+ applications generally make use of a blocking event loop ( gtk_main / Gtk::main ) to do their work, which interacts poorly with EventMachine. The way around it seems to be to explicitly "give it a tick", like so:
 
-<pre><code>  require 'gtk2'
+```ruby
+  require 'gtk2'
   require 'eventmachine'
   class MyApp
 
@@ -381,7 +398,8 @@ GTK+ applications generally make use of a blocking event loop ( gtk_main / Gtk::
     client = MyApp.new
     give_tick = proc { Gtk::main_iteration; EM.next_tick(give_tick); }
     give_tick.call
-  end</code></pre>
+  end
+```
 
 This avoids the blocking event loop (which stops EM from working) by running one iteration of its main loop every tick of EventMachine. This ensures GTK events are processed in a timely fashion without blocking EM from doing its work.
 
