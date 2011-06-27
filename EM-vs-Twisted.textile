@@ -39,17 +39,20 @@ h3. Versions
 
 h4. em_test.ru
 
-<pre><code>app = proc do |env|
+```ruby
+app = proc do |env|
   [200, {"Content-Type" => "text/plain"}, ["Hello. The time is #{Time.now.to_i}"]]
 end
 
-run app</code></pre>
+run app
+```
 
 Run with: thin start --rackup em_test.ru
 
 h4. twisted_test.py
 
-<pre><code>import time
+```python
+import time
 from twisted.internet import protocol, reactor
 
 class TimeProtocol(protocol.Protocol):
@@ -62,6 +65,7 @@ class TimeFactory(protocol.ServerFactory):
     protocol = TimeProtocol
 
 reactor.listenTCP(3001, TimeFactory())
-reactor.run()</code></pre>
+reactor.run()
+```
 
 Run with: python twisted_test.py
