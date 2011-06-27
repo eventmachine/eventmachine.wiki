@@ -2,7 +2,8 @@ h2. Using EventMachine in C/C++ Programs
 
 You can use EventMachine as a standalone library to implement high-speed I/O in C/C++ programs. An example of a simple EventMachine echo server.
 
-<pre><code>  #include "project.h"
+```cpp
+  #include "project.h"
   #include <iostream>
 
   using namespace std;
@@ -41,7 +42,8 @@ You can use EventMachine as a standalone library to implement high-speed I/O in 
     EM::Run(start);
     cout << "Finished Successfully!\n";
     return 0
-  }</code></pre>
+  }
+```
 
 In order to get this to compile you'll need to create a static library for your application to link against.
 
@@ -104,13 +106,17 @@ A sample project might look like the following
 
 A typical compiler command (on OSX) for the previous directory setup may look like:
 
-<pre><code>g++ -I. -I./include \
+```bash
+g++ -I. -I./include \
   -DHAVE_SYS_EVENT_H -DHAVE_SYS_QUEUE_H \
   -DHAVE_OPENSSL_SSL_H -DHAVE_OPENSSL_ERR_H  \
   -D_XOPEN_SOURCE -D_DARWIN_C_SOURCE -DOS_UNIX \
   -DHAVE_KQUEUE -DWITH_SSL \
-  -fno-common -D_XOPEN_SOURCE=1  -fno-common -pipe -fno-common -c source/*.cpp</code></pre>
+  -fno-common -D_XOPEN_SOURCE=1  -fno-common -pipe -fno-common -c source/*.cpp
+```
 
 A typical linker command (on OSX) for the previous directory setup may look like:
 
-<pre><code>g++ -o myserver main.o -L. -L./lib -L/usr/local/lib -leventmachine -lC -lcrypto -lssl  -lpthread -ldl -lobjc</code></pre>
+```bash
+g++ -o myserver main.o -L. -L./lib -L/usr/local/lib -leventmachine -lC -lcrypto -lssl  -lpthread -ldl -lobjc
+```
