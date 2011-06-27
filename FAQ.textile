@@ -6,11 +6,13 @@ h2. Does EM work with other Ruby threads running?
 
 Yes but if you do EM::connect from a different thread, then it may throw unbound errors. To avoid this put your EM::connect stuffs in a next_tick call.
 
-<pre><code>EM::next_tick { 
+```ruby
+EM::next_tick { 
   EM::connect server_name, port, Class { 
     # block
   } 
-}</code></pre>
+}
+```
 
 Then EM will work it in correctly, and almost instantaneously. You lose the ability to catch immediate connection errors, but it will be thread safe, and the code will run almost instantaneously!
 
@@ -109,7 +111,8 @@ h2. Does EM block on DNS resolutions (i.e. if you start a connection to takes_ag
 
 Yes. DnsRuby? has a workaround. See the mailing list for full details, or :
 
-<pre><code> require 'Dnsruby'
+```ruby
+ require 'Dnsruby'
  require 'eventmachine'
  res = Dnsruby::Resolver.new # use system defaults
  Dnsruby::Resolver.use_eventmachine
@@ -124,7 +127,8 @@ Yes. DnsRuby? has a workaround. See the mailing list for full details, or :
    df.errback {|msg, err|
      print "Sorry - can't resolve #{name}. Error = #{err}n"
    }
- }</code></pre>
+ }
+```
 
 This could easily be wrapped up in a new call, e.g. EM.connect_nonblock() {}
 
@@ -132,9 +136,11 @@ h2. Can you set variables 'per server' (and thereby reuse a server class with di
 
 Yes. Either set them in the block called on each server's connection.
 
-<pre><code> EventMachine::start_server host, port, LineCounterModule { |conn|
+```ruby
+ EventMachine::start_server host, port, LineCounterModule { |conn|
     #do stuff
- }</code></pre>
+ }
+```
 
 The "#do stuff" block will run each time the server is instantiated (i.e. it passes, to that block, the instantiation of your defined Module), so it's a way to access your servers and pass them parameter when each connection is created. In reality there is no server 'object' per se instantiated, until one is created for each connection, so this is a good place to load each with appropriate variables.
 
@@ -142,6 +148,8 @@ You could, however, .dup the class (in this case LineCounterModule) and then set
 
 h2. How do I get the latest source code?
 
-<pre><code>git clone git://github.com/eventmachine/eventmachine</code></pre>
+```bash
+git clone git://github.com/eventmachine/eventmachine
+```
 
 see [[Building EventMachine]] for more detailed instructions
