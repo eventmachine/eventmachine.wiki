@@ -1,6 +1,6 @@
 h2. The Reactor
 
-The reactor is the core of EventMachine. All of EM's processing happens in the reactor. Your application will create code that hooks into the reactor, using timers, socket connections or various other means. Typically you'll wrap your entire application inside an <code>EM#run</code>block.
+The reactor is the core of EventMachine. All of EM's processing happens in the reactor. Your application will create code that hooks into the reactor, using timers, socket connections or various other means. Typically you'll wrap your entire application inside an <code>EM#run</code> block.
 
 ```ruby
 EventMachine::run do
@@ -74,4 +74,4 @@ EventMachine::Timer.new(1, proc { puts 'hi' })
 
 * Instances can use blocks too of course...
 * Scheduled as soon as the reactor is unblocked, and in strict order of definition.
-* There's add_periodic_timer too..
+* There's add_periodic_timer too...
