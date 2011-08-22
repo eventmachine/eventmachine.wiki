@@ -54,3 +54,4 @@
 |Amazon S3|"http://github.com/peritor/happening":http://github.com/peritor/happening|
 ||"http://github.com/nulayer/uber-s3":https://github.com/nulayer/uber-s3|
 |OSCAR (AIM, ICQ)|"https://github.com/pavelrosputko/em-oscar":https://github.com/pavelrosputko/em-oscar|
+|RServe|"https://github.com/crapooze/em-rserve":https://github.com/crapooze/em-rserve|
