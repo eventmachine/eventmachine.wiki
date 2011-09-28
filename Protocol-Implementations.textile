@@ -15,7 +15,7 @@
 |SMTP|[Built-in]|
 ||"http://github.com/yakischloba/em-mailer":http://github.com/yakischloba/em-mailer|
 |Postgres|[Built-in]|
-||"http://github.com/jtoy/em_postgres":http://github.com/jtoy/em_postgres|
+||"http://github.com/jtoy/em-postgres":http://github.com/jtoy/em-postgres|
 ||"http://github.com/mperham/em_postgresql":http://github.com/mperham/em_postgresql [ActiveRecord]|
 |MemCache|[Built-in]|
 ||"http://github.com/astro/remcached":http://github.com/astro/remcached|
