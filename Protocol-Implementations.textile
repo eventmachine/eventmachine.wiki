@@ -17,6 +17,7 @@
 |Postgres|[Built-in]|
 ||"http://github.com/jtoy/em-postgres":http://github.com/jtoy/em-postgres|
 ||"http://github.com/mperham/em_postgresql":http://github.com/mperham/em_postgresql [ActiveRecord]|
+||"https://github.com/leftbee/em-postgresql-adapter":https://github.com/leftbee/em-postgresql-adapter|
 |MemCache|[Built-in]|
 ||"http://github.com/astro/remcached":http://github.com/astro/remcached|
 ||"http://github.com/cliffmoon/eventedcache":http://github.com/cliffmoon/eventedcache|
