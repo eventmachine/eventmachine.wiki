@@ -3,8 +3,8 @@ h2. The Reactor
 The reactor is the core of EventMachine. All of EM's processing happens in the reactor. Your application will create code that hooks into the reactor, using timers, socket connections or various other means. Typically you'll wrap your entire application inside an <code>EM#run</code> block.
 
 ```ruby
-EventMachine::run do
-  EventMachine::start_server ...
+EventMachine.run do
+  EventMachine.start_server ...
 end
 ```
 
@@ -17,7 +17,7 @@ There are a few different ways to define connections: blocks/procs, modules or c
 h3. Blocks/Procs
 
 ```ruby
-EventMachine::connect '127.0.0.1', 22 do |c|
+EventMachine.connect '127.0.0.1', 22 do |c|
   def c.receive_data(data)
     p data
   end
@@ -33,7 +33,7 @@ module Echo
   end
 end
 
-EventMachine::connect '127.0.0.1', 22, Echo
+EventMachine.connect '127.0.0.1', 22, Echo
 ```
 
 h3. Classes
@@ -50,7 +50,7 @@ class Echo < EventMachine::Connection
   end
 end
 
-EventMachine::connect '127.0.0.1', 22, Echo
+EventMachine.connect '127.0.0.1', 22, Echo
 ```
 
 h2. Timers
@@ -61,7 +61,7 @@ h3. Block/Proc
 
 ```ruby
 time = Time.now
-EventMachine::add_timer(1) do
+EventMachine.add_timer(1) do
   puts "hello one second from #{time}!"
 end
 ```
@@ -69,7 +69,7 @@ end
 h3. Instance
 
 ```ruby
-EventMachine::Timer.new(1, proc { puts 'hi' })
+EventMachine.Timer.new(1, proc { puts 'hi' })
 ```
 
 * Instances can use blocks too of course...
