@@ -22,6 +22,7 @@
 ||"http://github.com/astro/remcached":http://github.com/astro/remcached|
 ||"http://github.com/cliffmoon/eventedcache":http://github.com/cliffmoon/eventedcache|
 ||"http://github.com/cvillecsteele/evented-memcache-client":http://github.com/cvillecsteele/evented-memcache-client|
+||"https://github.com/mperham/dalli":https://github.com/mperham/dalli|
 ||"http://github.com/mperham/memcache-client":http://github.com/mperham/memcache-client|
 |XMPP|"http://github.com/tmm1/xmpp4em":http://github.com/tmm1/xmpp4em|
 ||"http://github.com/sprsquish/blather":http://github.com/sprsquish/blather|
