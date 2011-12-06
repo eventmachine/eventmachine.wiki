@@ -9,9 +9,9 @@
 |HTTPClient|[Built-in]|
 |HTTPClient2|[Built-in]|
 |AMQP|"http://github.com/tmm1/amqp":http://github.com/tmm1/amqp|
-|MySQL|"http://github.com/tmm1/em-mysql":http://github.com/tmm1/em-mysql|
-||"http://github.com/igrigorik/em-mysqlplus":http://github.com/igrigorik/em-mysqlplus|
-||"https://github.com/brianmario/mysql2/blob/master/lib/mysql2/em.rb":https://github.com/brianmario/mysql2/blob/master/lib/mysql2/em.rb|
+|MySQL|"https://github.com/brianmario/mysql2/blob/master/lib/mysql2/em.rb":https://github.com/brianmario/mysql2/blob/master/lib/mysql2/em.rb|
+||"http://github.com/tmm1/em-mysql":http://github.com/tmm1/em-mysql (unmaintained)|
+||"http://github.com/igrigorik/em-mysqlplus":http://github.com/igrigorik/em-mysqlplus (unmaintained)|
 |SMTP|[Built-in]|
 ||"http://github.com/yakischloba/em-mailer":http://github.com/yakischloba/em-mailer|
 |Postgres|[Built-in]|
