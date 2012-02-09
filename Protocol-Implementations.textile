@@ -59,3 +59,4 @@
 |OSCAR (AIM, ICQ)|"https://github.com/pavelrosputko/em-oscar":https://github.com/pavelrosputko/em-oscar|
 |RServe|"https://github.com/crapooze/em-rserve":https://github.com/crapooze/em-rserve|
 |SSH|"https://github.com/simulacre/em-ssh":https://github.com/simulacre/em-ssh|
+|Serial Port|"https://github.com/railsbob/em-serialport":https://github.com/railsbob/em-serialport|
