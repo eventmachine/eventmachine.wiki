@@ -7,15 +7,15 @@ As a user you are free to use the software under either license.
 * "GNU General Public License, Version 2":http://www.gnu.org/licenses/gpl-2.0.txt
 * "Ruby License":http://www.ruby-lang.org/en/LICENSE.txt
 
-Some files under difference licensing terms may be packages with your distribution of EventMachine. Full details of these different licenses and files can be found in the file "LEGAL":http://github.com/eventmachine/eventmachine/raw/master/docs/LEGAL that comes with the distribution.
+Some files under difference licensing terms may be packages with your distribution of EventMachine. Full details of these different licenses and files can be found in the file "LEGAL":https://raw.github.com/eventmachine/eventmachine/master/docs/old/LEGAL that comes with the distribution.
 
-The exact license text for the projects Ruby License can be found in the file "COPYING":http://github.com/eventmachine/eventmachine/raw/master/docs/COPYING that comes with the distribution.
+The exact license text for the projects Ruby License can be found in the file "LICENSE":https://raw.github.com/eventmachine/eventmachine/master/LICENSE that comes with the distribution.
 
-A copy of the "GPL v2 license text":http://github.com/eventmachine/eventmachine/raw/master/docs/GPL is also bundled with the distribution.
+A copy of the "GPL v2 license text":https://raw.github.com/eventmachine/eventmachine/master/GNU is also bundled with the distribution.
 
 h3. Copyright
 
-The main EventMachine source is the copyright of Francis Cianfrocca, except where otherwise stated in "LEGAL":http://github.com/eventmachine/eventmachine/raw/master/docs/LEGAL.
+The main EventMachine source is the copyright of Francis Cianfrocca, except where otherwise stated in "LEGAL":https://raw.github.com/eventmachine/eventmachine/master/docs/old/LEGAL.
 
 h3. Patches
 
