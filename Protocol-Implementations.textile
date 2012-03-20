@@ -50,8 +50,8 @@
 ||"https://github.com/dougbradbury/rubarb":https://github.com/dougbradbury/rubarb|
 |IRC|"http://github.com/Sutto/marvin":http://github.com/Sutto/marvin|
 |Spec|"http://github.com/tmm1/em-spec":http://github.com/tmm1/em-spec|
-|Cassandra|"http://github.com/fauna/cassandra":http://github.com/fauna/cassandra|
-|Thrift|"http://github.com/fauna/thrift_client":http://github.com/fauna/thrift_client|
+|Cassandra|"https://github.com/twitter/cassandra":https://github.com/twitter/cassandra|
+|Thrift|"http://github.com/twitter/thrift_client":http://github.com/twitter/thrift_client|
 |Solr|"http://github.com/mwmitchell/rsolr-async":http://github.com/mwmitchell/rsolr-async|
 |Syslog|"http://github.com/melito/em-syslog":http://github.com/melito/em-syslog|
 |Amazon S3|"http://github.com/peritor/happening":http://github.com/peritor/happening|
