@@ -31,6 +31,7 @@
 ||"http://github.com/mperham/em-resolv-replace":http://github.com/mperham/em-resolv-replace|
 ||"http://github.com/ibc/em-udns":http://github.com/ibc/em-udns|
 |PowerDNS|"http://github.com/martinemde/em-powerdns":http://github.com/martinemde/em-powerdns|
+|WHOIS|"http://github.com/mikejarema/em-whois":http://github.com/mikejarema/em-whois|
 |ICMP|"http://github.com/yakischloba/icmp4em":http://github.com/yakischloba/icmp4em|
 |XML Push Parser|"http://github.com/eventmachine/evma_xmlpushparser":http://github.com/eventmachine/evma_xmlpushparser|
 |Redis|"http://github.com/madsimian/em-redis":http://github.com/madsimian/em-redis|
