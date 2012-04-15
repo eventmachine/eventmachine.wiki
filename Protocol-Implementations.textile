@@ -26,6 +26,7 @@
 ||"http://github.com/mperham/memcache-client":http://github.com/mperham/memcache-client|
 |XMPP|"http://github.com/tmm1/xmpp4em":http://github.com/tmm1/xmpp4em|
 ||"http://github.com/sprsquish/blather":http://github.com/sprsquish/blather|
+||"https://github.com/crapooze/em-xmpp":https://github.com/crapooze/em-xmpp|
 |DNS|"http://github.com/astro/em-dns":http://github.com/astro/em-dns|
 ||"http://github.com/astro/em-asyncns":http://github.com/astro/em-asyncns|
 ||"http://github.com/mperham/em-resolv-replace":http://github.com/mperham/em-resolv-replace|
