@@ -1,4 +1,3 @@
-* "Testing Evented and AMQP apps with EMSpec":http://kallistec.com/2009/04/25/testing-evented-and-amqp-apps-with-em-spec/
 * "EM HTTP Request Screencast":http://everburning.com/news/eventmachine-screencast-em-http-request/
 * "EventMachine Introduction":http://everburning.com/news/eventmachine-introductions/
 * "Playing with EventMachine":http://everburning.com/news/playing-with-eventmachine/
