@@ -51,6 +51,7 @@
 |RPC|"http://github.com/oleganza/emrpc":http://github.com/oleganza/emrpc|
 ||"https://github.com/dougbradbury/rubarb":https://github.com/dougbradbury/rubarb|
 |IRC|"http://github.com/Sutto/marvin":http://github.com/Sutto/marvin|
+||https://github.com/IRCRuby/ircd_slim|
 |Spec|"http://github.com/tmm1/em-spec":http://github.com/tmm1/em-spec|
 |Cassandra|"https://github.com/twitter/cassandra":https://github.com/twitter/cassandra|
 |Thrift|"http://github.com/twitter/thrift_client":http://github.com/twitter/thrift_client|
