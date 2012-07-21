@@ -52,6 +52,7 @@
 ||"https://github.com/dougbradbury/rubarb":https://github.com/dougbradbury/rubarb|
 |IRC|"http://github.com/Sutto/marvin":http://github.com/Sutto/marvin|
 ||"https://github.com/IRCRuby/ircd_slim":https://github.com/IRCRuby/ircd_slim|
+||"https://github.com/flowdock/oulu":https://github.com/flowdock/oulu|
 |Spec|"http://github.com/tmm1/em-spec":http://github.com/tmm1/em-spec|
 |Cassandra|"https://github.com/twitter/cassandra":https://github.com/twitter/cassandra|
 |Thrift|"http://github.com/twitter/thrift_client":http://github.com/twitter/thrift_client|
