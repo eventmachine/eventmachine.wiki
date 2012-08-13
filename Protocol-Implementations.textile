@@ -36,7 +36,8 @@
 |WHOIS|"http://github.com/mikejarema/em-whois":http://github.com/mikejarema/em-whois|
 |ICMP|"http://github.com/yakischloba/icmp4em":http://github.com/yakischloba/icmp4em|
 |XML Push Parser|"http://github.com/eventmachine/evma_xmlpushparser":http://github.com/eventmachine/evma_xmlpushparser|
-|Redis|"http://github.com/madsimian/em-redis":http://github.com/madsimian/em-redis|
+|Redis|"http://github.com/mloughran/em-hiredis":http://github.com/mloughran/em-hiredis|
+||"http://github.com/madsimian/em-redis":http://github.com/madsimian/em-redis|
 |MongoDB|"http://github.com/tmm1/rmongo":http://github.com/tmm1/rmongo|
 ||"http://github.com/bcg/em-mongo":http://github.com/bcg/em-mongo|
 |CouchDB|"http://github.com/saivenkat/em-couchdb":http://github.com/saivenkat/em-couchdb|
