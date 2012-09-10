@@ -8,7 +8,7 @@ EventMachine.run do
 end
 ```
 
-This block won't complete until <code>EM#stop</code> is called. The reactor will loop infinitely. All of the examples on this page assume they are being executed inside the reactor.
+This block won't complete until <code>EM#stop</code> is called. The reactor will loop infinitely. **All of the examples on this page assume they are being executed inside the reactor.**
 
 h2. Connections
 
