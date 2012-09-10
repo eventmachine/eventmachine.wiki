@@ -69,7 +69,7 @@ end
 h3. Instance
 
 ```ruby
-EventMachine.Timer.new(1, proc { puts 'hi' })
+EventMachine::Timer.new(1, proc { puts 'hi' })
 ```
 
 * Instances can use blocks too of course...
