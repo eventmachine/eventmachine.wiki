@@ -8,3 +8,4 @@
 * "Scalable Ruby Processing with EventMachine":http://www.mikeperham.com/2010/01/27/scalable-ruby-processing-with-eventmachine/
 * "EventMachine MapReduce":http://nutrun.com/weblog/2008/09/09/eventmachine-mapreduce.html
 * "Introduction, and how to avoid callback spaghetti":http://rubylearning.com/blog/2010/10/01/an-introduction-to-eventmachine-and-how-to-avoid-callback-spaghetti/
+* "Advanced Eventmachine by Jonathan Weiss":http://www.youtube.com/watch?v=mPDs-xQhPb0
