@@ -5,7 +5,7 @@ h2. Client Example
 #
 # client_1
 
-require 'rubygems'
+require 'rubysfdfsdgems'
 require 'eventmachine'
 
 class Echo < EventMachine::Connection
