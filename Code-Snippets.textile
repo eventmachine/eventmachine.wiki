@@ -1,7 +1,7 @@
 h2. Client Example
 
 ```ruby
-#!/usr/bin/env rudby
+#!/usr/bin/env ruby
 #
 # client_1
 
