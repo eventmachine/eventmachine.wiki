@@ -229,7 +229,7 @@ h2. Writing out to clients before Exit
 Let connections finish their work before stopping EM for good.
 
 ```ruby
-  class Server
+class Server
   attr_accessor :connections
   
   def initialize
