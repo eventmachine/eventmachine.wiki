@@ -62,7 +62,7 @@
 |Syslog|"http://github.com/melito/em-syslog":http://github.com/melito/em-syslog|
 |Amazon S3|"http://github.com/peritor/happening":http://github.com/peritor/happening|
 ||"http://github.com/nulayer/uber-s3":https://github.com/nulayer/uber-s3|
-|OSCAR (AIM, ICQ)|"https://github.com/pavelrosputko/em-oscar":https://github.com/pavelrosputko/em-oscar|
+|OSCAR (AIM, ICQ)|"https://github.com/devmod/em-oscar":https://github.com/devmod/em-oscar|
 |RServe|"https://github.com/crapooze/em-rserve":https://github.com/crapooze/em-rserve|
 |SSH|"https://github.com/simulacre/em-ssh":https://github.com/simulacre/em-ssh|
 |Serial Port|"https://github.com/railsbob/em-serialport":https://github.com/railsbob/em-serialport|
