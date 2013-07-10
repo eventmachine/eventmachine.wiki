@@ -200,7 +200,7 @@ Programming EM to handle keyboard input in Ruby is simplicity itself. Just use E
   }
 ```
 
-If you want EM to send line-buffered keyboard input to your program, just include the LineText?2 protocol module in your handler class or module:
+If you want EM to send line-buffered keyboard input to your program, just include the LineText2 protocol module in your handler class or module:
 
 ```ruby
   require 'rubygems'
