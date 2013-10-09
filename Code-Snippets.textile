@@ -19,7 +19,7 @@ class Echo < EventMachine::Connection
 end
 
 EventMachine.run {
-  EventMachine.connect '127.0.0.1', 8081, Echo
+  EventMachine.start_server '127.0.0.1', 8081, Echo
 }
 ```
 
