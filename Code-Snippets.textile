@@ -265,10 +265,6 @@ end
 class Connection < EventMachine::Connection
   attr_accessor :server
   
-  def post_init
-    server.connections.append(self)
-  end
-
   def unbind
     server.connections.delete(self)
   end
