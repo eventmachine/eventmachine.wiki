@@ -396,7 +396,7 @@ GTK+ applications generally make use of a blocking event loop ( gtk_main / Gtk::
 
   EM::run do
     client = MyApp.new
-    give_tick = proc { Gtk::main_iteration; EM.next_tick(give_tick); }
+    give_tick = proc { Gtk::main_iteration_do(false); EM.next_tick(give_tick); }
     give_tick.call
   end
 ```
