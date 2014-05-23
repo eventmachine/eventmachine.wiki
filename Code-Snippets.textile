@@ -8,7 +8,7 @@ h2. Client Example
 require 'rubygems'
 require 'eventmachine'
 
-class Echo < EventMachine::Connection
+class EchoClient < EventMachine::Connection
   def post_init
     send_data 'Hello'
   end
@@ -19,7 +19,7 @@ class Echo < EventMachine::Connection
 end
 
 EventMachine.run {
-  EventMachine.start_server '127.0.0.1', 8081, Echo
+  EventMachine::connect '127.0.0.1', 8081, Echo
 }
 ```
 
@@ -51,7 +51,7 @@ class Echo < EventMachine::Connection
 end
 
 EventMachine.run {
-  EventMachine.start_server '127.0.0.1', 8081, Echo
+  EventMachine.connect '127.0.0.1', 8081, Echo
 }
 ```
 
@@ -422,4 +422,3 @@ EventMachine.run do
   end
 end
 ```
-
