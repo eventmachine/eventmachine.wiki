@@ -8,7 +8,7 @@ h2. Client Example
 require 'rubygems'
 require 'eventmachine'
 
-class EchoClient < EventMachine::Connection
+class Echo < EventMachine::Connection
   def post_init
     send_data 'Hello'
   end
