@@ -91,7 +91,7 @@ Yes. When you call EM#start_server, pass 0 as the port number. Use EM#get_sockna
 
 h2. What are deferrables?
 
-See [[Deferrables]]
+See [[EM::Deferrable-and-EM.defer]]
 
 h2. Can you give the EM thread special priority?
 
