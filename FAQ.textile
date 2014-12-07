@@ -89,6 +89,15 @@ h2. Can I start a server on 'a random available port'?
 
 Yes. When you call EM#start_server, pass 0 as the port number. Use EM#get_sockname with the object returned from EM#start_server to find out what port number actually was assigned to the server. (This works as of the HEAD revision checked in on 15May08.)
 
+```ruby
+EM.run do
+  server = EM.start_server '127.0.0.1', 0, Handler  # port arg is 0
+  sockname = EM.get_sockname( server )  # Get data structure
+  port, * = Socket.unpack_sockaddr_in( sockname )  # Extract port (and ip addr)
+  puts "Running on port #{port}"
+end
+```
+
 h2. What are deferrables?
 
 See [[EM::Deferrable-and-EM.defer]]
