@@ -41,7 +41,7 @@
 |MongoDB|"http://github.com/tmm1/rmongo":http://github.com/tmm1/rmongo|
 ||"http://github.com/bcg/em-mongo":http://github.com/bcg/em-mongo|
 |CouchDB|"http://github.com/saivenkat/em-couchdb":http://github.com/saivenkat/em-couchdb|
-|Beanstalk|"http://github.com/dj2/em-jack":http://github.com/dj2/em-jack|
+|Beanstalk|"https://github.com/igrigorik/em-jack":https://github.com/igrigorik/em-jack|
 |SNMP|"http://github.com/normelton/snmp4em":http://github.com/normelton/snmp4em|
 |HTTPRequest|"http://github.com/igrigorik/em-http-request":http://github.com/igrigorik/em-http-request|
 |HTTPServer|"http://github.com/eventmachine/evma_httpserver":http://github.com/eventmachine/evma_httpserver|
