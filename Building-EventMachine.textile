@@ -7,7 +7,7 @@
 
 EventMachine may require the following dependencies, depending on your specific usage:
 
-* Ruby
-* Bundler
+* Ruby 1.8.7 or higher
+* Bundler 1.0 or higher
 * libstdc++ (some systems, such as debian, may require a development package, i.e. `libstdc++-dev`)
 * OpenSSL is optional to provide SSL/TLS transport encryption
