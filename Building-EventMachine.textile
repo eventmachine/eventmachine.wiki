@@ -1,12 +1,13 @@
 <pre><code>  git clone git://github.com/eventmachine/eventmachine.git
   cd eventmachine
-  rake build
+  bundle install --path vendor/bundle
+  bundle exec rake compile
 
-  irb -Ilib:ext</code></pre>
+  bundle exec irb</code></pre>
 
 EventMachine may require the following dependencies, depending on your specific usage:
 
 * OpenSSL
-* libstd++ (some systems, such as debian, may require an explicit install in order for the compiler to support this)
+* libstdc++ (some systems, such as debian, may require a development package, i.e. `libstdc++-dev`)
 * Ruby
-* Rake
+* Bunler
