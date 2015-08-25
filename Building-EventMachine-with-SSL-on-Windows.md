@@ -12,3 +12,4 @@ To compile it with SSL using bundler issue following command before installing t
 
     bundle config build.eventmachine --with-ssl-dir=c:/OpenSSL
     
+The above works fine from 1.0.8
