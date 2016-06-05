@@ -22,7 +22,7 @@ Take these tests with a pinch of salt, as the old saying goes something along th
 
 The results are remarkably similar - with EM beating Twisted at some concurrency levels, and vica versa. There doesn't seem to be an obvious difference in requests per second - even with an extremely large volume of requests.
 
-To be honest, I'm a bit surprised. Ruby isn't know for it's speed, and we're already using 2 more gems, Thin and Rack which, although they are as light as possible, still add overhead.
+To be honest, I'm a bit surprised. Ruby isn't known for it's speed, and we're already using 2 more gems, Thin and Rack which, although they are as light as possible, still add overhead.
 
 When it comes down to virtual memory Ruby uses a hefty 47 mb, but Python isn't much better at 39 mb. I don't suppose that would be a deal breaker for most people though.
 
