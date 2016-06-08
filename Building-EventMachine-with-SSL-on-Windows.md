@@ -14,4 +14,4 @@ To compile it with SSL using bundler issue following command before installing t
     
 The above works fine from 1.0.8
 
-The above no longer works for **1.2.x**. See [#614](https://github.com/eventmachine/eventmachine/issues/614).
+The above no longer works for **1.2.x**. See #614.
