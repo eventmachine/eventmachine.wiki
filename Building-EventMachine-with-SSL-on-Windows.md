@@ -1,1 +1,1 @@
-Fuck you windows users and all your needs. (c) Ruby community
+Fuck you windows users (c) Ruby community
