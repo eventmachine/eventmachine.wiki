@@ -1,4 +1,4 @@
-<pre><code>  git clone git://github.com/eventmachine/eventmachine.git
+<pre><code>  git clone https://github.com/eventmachine/eventmachine.git
   cd eventmachine
   bundle install --path vendor/bundle
   bundle exec rake compile
