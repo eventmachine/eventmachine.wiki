@@ -21,3 +21,5 @@ PS. I am not totally sure why but bundle config does not always work as expected
 PS2. As per https://github.com/eventmachine/eventmachine/issues/689
 
     gem install eventmachine --platform ruby -- --with-ssl-dir=c:/OpenSSL
+
+to force local compilation and not to download precompiled gem without SSL
