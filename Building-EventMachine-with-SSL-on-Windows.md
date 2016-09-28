@@ -17,3 +17,7 @@ The above works fine from 1.0.8
 PS. I am not totally sure why but bundle config does not always work as expected and I am forced to manually uninstall gem and install it again with proper flag as below:
 
     gem install eventmachine -- --with-ssl-dir=c:/OpenSSL
+
+PS2. As per https://github.com/eventmachine/eventmachine/issues/689
+
+    gem install eventmachine --platform ruby -- --with-ssl-dir=c:/OpenSSL
