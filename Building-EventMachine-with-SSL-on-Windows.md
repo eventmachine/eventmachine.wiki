@@ -2,7 +2,7 @@ To compile EM with SSL on Windows one needs to have OpenSSL libraries and header
 
 Make sure you download bigger package described as "Recommended for software developers by the creators of OpenSSL" - it should contain lib/MinGW and include/openssl subdirectories
 
-Download and installed it to preferred directory for example C:\OpenSSL
+Download and install it to preferred directory for example C:\OpenSSL
 
 To compile the gem from source with SSL use following command:
 
