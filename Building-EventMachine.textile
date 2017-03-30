@@ -17,5 +17,5 @@ h2. Docker @ruby:alpine@
 When building on the `ruby:alpine` base Docker image you need to install the following packages:
 
 ```
-apk add g++ musl-dev make
+apk --update add g++ musl-dev make
 ```
