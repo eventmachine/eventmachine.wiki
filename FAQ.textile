@@ -55,7 +55,9 @@ h2. Which are the methods you can redefine, then, that get called?
 
 <code>#post_init</code>, <code>#receive_data</code>, <code>#unbind</code>, and, for clients, <code>#connection_completed</code>.
 
-What if I have a server connect to a client on the same host running within the same EM--which one gets executed first? From experimentation, it appears to be post_init(client), client block, post_init server, server block, connection_completed(client), then unbind of the one that makes the first call to close_connection (i.e. if server calls close_connection, its unbind is called first [right then?], then the clients').
+h2. What if I have a server connect to a client on the same host running within the same EM -- which one gets executed first? 
+
+From experimentation, it appears to be post_init(client), client block, post_init server, server block, connection_completed(client), then unbind of the one that makes the first call to close_connection (i.e. if server calls close_connection, its unbind is called first [right then?], then the clients').
 
 h2. Can I use instance variables?
 
