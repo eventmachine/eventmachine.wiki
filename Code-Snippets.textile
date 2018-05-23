@@ -186,36 +186,36 @@ EventMachine can respond to keyboard events. This gives your event-driven progra
 Programming EM to handle keyboard input in Ruby is simplicity itself. Just use EventMachine#open_keyboard, and supply the name of a Ruby module or class that will receive the input:
 
 ```ruby
-  require 'rubygems'
-  require 'eventmachine'
- 
-  module MyKeyboardHandler
-    def receive_data keystrokes
-      puts "I received the following data from the keyboard: #{keystrokes}"
-    end
+require 'rubygems'
+require 'eventmachine'
+
+module MyKeyboardHandler
+  def receive_data keystrokes
+    puts "I received the following data from the keyboard: #{keystrokes}"
   end
- 
-  EM.run {
-     EM.open_keyboard(MyKeyboardHandler)
-  }
+end
+
+EM.run {
+   EM.open_keyboard(MyKeyboardHandler)
+}
 ```
 
 If you want EM to send line-buffered keyboard input to your program, just include the LineText2 protocol module in your handler class or module:
 
 ```ruby
-  require 'rubygems'
-  require 'eventmachine'
+require 'rubygems'
+require 'eventmachine'
 
-  module MyKeyboardHandler
-    include EM::Protocols::LineText2
-    def receive_line data
-      puts "I received the following line from the keyboard: #{data}"
-    end
+module MyKeyboardHandler
+  include EM::Protocols::LineText2
+  def receive_line data
+    puts "I received the following line from the keyboard: #{data}"
   end
- 
-  EM.run {
-    EM.open_keyboard(MyKeyboardHandler)
-  }
+end
+
+EM.run {
+  EM.open_keyboard(MyKeyboardHandler)
+}
 ```
 
 As we said, simplicity itself. You can call EventMachine#open_keyboard at any time while the EM reactor loop is running. In other words, the method invocation may appear anywhere in an EventMachine#run block, or in any code invoked in the #run block.
@@ -282,26 +282,26 @@ h2. Ports
 h3. Start a server on an unassigned port
 
 ```ruby
-  require 'socket'
+require 'socket'
 
-  EM.run {
-    srvr = EM.start_server "0.0.0.0", 0
-    p Socket.unpack_sockaddr_in( EM.get_sockname( srvr ))
-  }
+EM.run {
+  srvr = EM.start_server "0.0.0.0", 0
+  p Socket.unpack_sockaddr_in( EM.get_sockname( srvr ))
+}
 ```
 
 h3. Determine clients port
 
 ```ruby
-  port, *ip_parts = get_peername[2,6].unpack "nC4"
-  ip = ip_parts.join('.')
+port, *ip_parts = get_peername[2,6].unpack "nC4"
+ip = ip_parts.join('.')
 ```
 
 or
 
 ```ruby
-  require 'socket'
-  port, ip = Socket.unpack_sockaddr_in(get_peername)
+require 'socket'
+port, ip = Socket.unpack_sockaddr_in(get_peername)
 ```
 
 h2. EM over a Serial Port
@@ -309,75 +309,75 @@ h2. EM over a Serial Port
 It is actually possible to use Guilliame Perionnet's "ruby-serialport":http://rubyforge.org/projects/ruby-serialport/ library with (the pure Ruby) EventMachine. The following code works with EventMachine 0.12.2 and ruby-serialport 0.7.0:
 
 ```ruby
-  $eventmachine_library = :pure_ruby # need to force pure ruby
-  require 'eventmachine'
-  gem_original_require 'serialport'
-  require 'smsrelay/gsmpdu'
+$eventmachine_library = :pure_ruby # need to force pure ruby
+require 'eventmachine'
+gem_original_require 'serialport'
+require 'smsrelay/gsmpdu'
 
-  module EventMachine
-    class EvmaSerialPort < StreamObject
-      def self.open(dev, baud, databits, stopbits, parity)
-        io = SerialPort.new(dev, baud, databits, stopbits, parity)
-        return(EvmaSerialPort.new(io))
-      end
+module EventMachine
+  class EvmaSerialPort < StreamObject
+    def self.open(dev, baud, databits, stopbits, parity)
+      io = SerialPort.new(dev, baud, databits, stopbits, parity)
+      return(EvmaSerialPort.new(io))
+    end
 
-      def initialize(io)
-        super
-      end
+    def initialize(io)
+      super
+    end
 
-      ##
-      # Monkeypatched version of EventMachine::StreamObject#eventable_read so
-      # that EOFErrors from the SerialPort object (which the ruby-serialport
-      # library uses to signal the fact that there is no more data available
-      # for reading) do not cause the connection to unbind.
-      def eventable_read
-        @last_activity = Reactor.instance.current_loop_time
-        begin
-          if io.respond_to?(:read_nonblock)
-            10.times {
-              data = io.read_nonblock(4096)
-              EventMachine::event_callback uuid, ConnectionData, data
-            }
-          else
-            data = io.sysread(4096)
+    ##
+    # Monkeypatched version of EventMachine::StreamObject#eventable_read so
+    # that EOFErrors from the SerialPort object (which the ruby-serialport
+    # library uses to signal the fact that there is no more data available
+    # for reading) do not cause the connection to unbind.
+    def eventable_read
+      @last_activity = Reactor.instance.current_loop_time
+      begin
+        if io.respond_to?(:read_nonblock)
+          10.times {
+            data = io.read_nonblock(4096)
             EventMachine::event_callback uuid, ConnectionData, data
-          end
-        rescue Errno::EAGAIN, Errno::EWOULDBLOCK, EOFError
-          # no-op
-        rescue Errno::ECONNRESET, Errno::ECONNREFUSED
-          @close_scheduled = true
-          EventMachine::event_callback uuid, ConnectionUnbound, nil
+          }
+        else
+          data = io.sysread(4096)
+          EventMachine::event_callback uuid, ConnectionData, data
         end
-      end
-    end
-
-    class << self
-      def connect_serial(dev, baud, databits, stopbits, parity)
-        EvmaSerialPort.open(dev, baud, databits, stopbits, parity).uuid
-      end
-    end
-
-    def EventMachine::open_serial(dev, baud, databits, stopbits, parity,
-                                  handler=nil)
-      klass = if (handler and handler.is_a?(Class))
-            handler
-          else
-            Class.new( Connection ) {handler and include handler}
-          end
-      s = connect_serial(dev, baud, databits, stopbits, parity)
-      c = klass.new s
-      @conns[s] = c
-      block_given? and yield c
-      c
-    end
-
-    class Connection
-      # This seems to be necessary with EventMachine 0.12.x
-      def associate_callback_target(sig)
-        return(nil)
+      rescue Errno::EAGAIN, Errno::EWOULDBLOCK, EOFError
+        # no-op
+      rescue Errno::ECONNRESET, Errno::ECONNREFUSED
+        @close_scheduled = true
+        EventMachine::event_callback uuid, ConnectionUnbound, nil
       end
     end
   end
+
+  class << self
+    def connect_serial(dev, baud, databits, stopbits, parity)
+      EvmaSerialPort.open(dev, baud, databits, stopbits, parity).uuid
+    end
+  end
+
+  def EventMachine::open_serial(dev, baud, databits, stopbits, parity,
+                                handler=nil)
+    klass = if (handler and handler.is_a?(Class))
+          handler
+        else
+          Class.new( Connection ) {handler and include handler}
+        end
+    s = connect_serial(dev, baud, databits, stopbits, parity)
+    c = klass.new s
+    @conns[s] = c
+    block_given? and yield c
+    c
+  end
+
+  class Connection
+    # This seems to be necessary with EventMachine 0.12.x
+    def associate_callback_target(sig)
+      return(nil)
+    end
+  end
+end
 ```
 
 h2. Using EventMachine with GTK+
@@ -385,20 +385,20 @@ h2. Using EventMachine with GTK+
 GTK+ applications generally make use of a blocking event loop ( gtk_main / Gtk::main ) to do their work, which interacts poorly with EventMachine. The way around it seems to be to explicitly "give it a tick", like so:
 
 ```ruby
-  require 'gtk2'
-  require 'eventmachine'
-  class MyApp
+require 'gtk2'
+require 'eventmachine'
+class MyApp
 
-    def initialize
-      EM::connect ...
-    end
+  def initialize
+    EM::connect ...
   end
+end
 
-  EM::run do
-    client = MyApp.new
-    give_tick = proc { Gtk::main_iteration_do(false); EM.next_tick(give_tick); }
-    give_tick.call
-  end
+EM::run do
+  client = MyApp.new
+  give_tick = proc { Gtk::main_iteration_do(false); EM.next_tick(give_tick); }
+  give_tick.call
+end
 ```
 
 This avoids the blocking event loop (which stops EM from working) by running one iteration of its main loop every tick of EventMachine. This ensures GTK events are processed in a timely fashion without blocking EM from doing its work.
