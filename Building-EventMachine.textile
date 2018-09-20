@@ -12,10 +12,16 @@ EventMachine may require the following dependencies, depending on your specific 
 * libstdc++ (some systems, such as debian, may require a development package, i.e. `libstdc++-dev`)
 * OpenSSL is optional to provide SSL/TLS transport encryption
 
-h2. Docker @ruby:alpine@
+h2. Alpine
 
-When building on the `ruby:alpine` base Docker image you need to install the following packages:
+When building on the alpine base Docker image (e.g. @ruby:alpine@) you need to install the following packages:
 
 ```
-apk --update add g++ musl-dev make
+apk add --no-cache g++ musl-dev make
+```
+
+To run it, you need to make sure @libstdc++@ is installed.
+
+```
+apk add --no-cache libstdc++
 ```
