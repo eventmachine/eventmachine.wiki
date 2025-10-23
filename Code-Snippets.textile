@@ -239,6 +239,7 @@ class Server
   def start
     @signature = EventMachine.start_server('0.0.0.0', 3000, Connection) do |con|
       con.server = self
+      @connections << con
     end
   end
   
@@ -264,7 +265,7 @@ end
 
 class Connection < EventMachine::Connection
   attr_accessor :server
-  
+
   def unbind
     server.connections.delete(self)
   end
